@@ -1,0 +1,6 @@
+{
+  "name": "Jacques Servières — Musée Numérique de la Dhuys",
+  "description": "Musée numérique immersif consacré à Jacques Servières, peintre et sculpteur français : de l'ancien aqueduc de la Dhuys aux sculptures monumentales de Chessy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
